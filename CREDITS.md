@@ -10,8 +10,11 @@ Earth Atlas stands on the work of others. Thank you to everyone below. Files in 
 
 - Earth day, night and relief imagery: based on NASA Earth Observatory and Visible Earth imagery (Blue Marble and Black Marble families). NASA media is generally not copyrighted; see the NASA media usage guidelines at https://www.nasa.gov/nasa-brand-center/images-and-media/
 - Country borders, states, rivers, lakes, railways, roads, airports and cities: Natural Earth, public domain. https://www.naturalearthdata.com
-- India district boundaries and district centres: derived from openly published Indian administrative boundary data. Boundaries are illustrative and are not an official map.
 - Place names and population figures: rounded values from public references.
+
+## India districts layer
+
+The India districts layer (about 726 district centres and an outline overlay) was compiled for this app from public administrative data. The exact original dataset was not recorded when the layer was built, so no specific source is claimed here. It is illustrative only and is not an official map. If you can identify or supply the original source, or if you hold rights to it, please open an Issue so it can be credited or replaced.
 
 ## Notices
 
