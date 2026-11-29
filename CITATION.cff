@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: Earth Atlas
+type: software
+authors: [{family-names: Shaik, given-names: Fahimuddin}]
+repository-code: https://github.com/fahim6285/earth-atlas
+url: https://fahim6285.github.io/earth-atlas/
+license: MIT
+version: 1.0.0
+date-released: 2026-11-30
+abstract: Interactive 3D globe of the Earth with real imagery, borders, rivers, railways, highways, airports, cities and live day and night. Open source and free for learning.
