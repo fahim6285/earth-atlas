@@ -4,6 +4,8 @@ An interactive 3D globe of the Earth with real imagery, borders, rivers, railway
 
 ![Earth Atlas preview](docs/preview.png)
 
+**Live demo: [fahim6285.github.io/earth-atlas](https://fahim6285.github.io/earth-atlas/)** (opens in any modern browser, nothing to install)
+
 Free and open source (MIT). Made by [Fahimuddin Shaik](https://github.com/fahim6285) and dedicated to students, teachers and curious minds everywhere.
 
 ## What you can do
