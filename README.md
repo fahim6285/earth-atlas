@@ -78,3 +78,7 @@ MIT, see [LICENSE](LICENSE). Use it, learn from it and build on it. A link back 
 ## Contributing
 
 Bug reports, ideas and pull requests are welcome. Please open an issue first for big changes.
+
+## Disclaimer
+
+This is an educational, non-commercial project. Code is MIT licensed; third-party textures, imagery and map data keep their own licences, and borders are illustrative only. Please read [DISCLAIMER.md](DISCLAIMER.md).
