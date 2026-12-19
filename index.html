@@ -48,7 +48,7 @@ html,body{font:15px/1.45 'Alegreya Sans',system-ui,sans-serif}
 #read h3{font:800 18px 'Alegreya Sans SC',serif;letter-spacing:.04em;color:var(--cyan)}
 #hud,#hint{border-style:dotted}
 </style>
-</head><body>
+<style id="plain">@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}</style></head><body>
 <canvas id="stage" aria-label="Interactive globe of the Earth. Drag to rotate, scroll to zoom, click for coordinates."></canvas>
 <div id="labels" aria-hidden="true"></div>
 <div id="brand" class="panel"><h1>Earth Atlas</h1><span>Real imagery, borders, rivers, rails, airports</span>
@@ -288,4 +288,4 @@ LAYER_DEFS.forEach(function(d){if(d.on){if(d.names||d.cloud)lay[d.id]=true;else 
 setTimeout(function(){document.getElementById('boot').classList.add('gone');},2500);
 requestAnimationFrame(frame);
 })();
-</script></body></html>
+</script><script id="errguard">(function(){var shown=0;function say(){if(shown++)return;var d=document.createElement('div');d.setAttribute('role','alert');d.style.cssText='position:fixed;left:12px;bottom:12px;max-width:340px;z-index:99999;background:#222;color:#fff;font:13px/1.4 system-ui,sans-serif;padding:10px 14px;border-radius:3px';d.textContent='Something went wrong in this page. Reload it to continue. Your files stay on your device.';d.onclick=function(){d.remove();shown=0};document.body.appendChild(d)}addEventListener('error',function(e){if(e&&e.target&&e.target!==window)return;say()});addEventListener('unhandledrejection',say)})();</script></body></html>
